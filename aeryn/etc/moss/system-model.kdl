@@ -106,6 +106,7 @@ packages {
     pulseaudio-utils
     f3
     libxkbcommon-utils
+    bear
     "binary(fuser)"
 
     // Compositors
