@@ -557,6 +557,7 @@ window-rule {
     // baba-is-float true
     // tiled-state true
     // tiled-state false
+    // grab-mouse-when-focused true
 
     // variable-refresh-rate "fullscreen-only"
 
