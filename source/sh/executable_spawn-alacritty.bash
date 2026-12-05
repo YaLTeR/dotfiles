@@ -24,7 +24,7 @@ main() {
         fi
     fi
 
-    if ! alacritty msg --socket="$socket" create-window --working-directory="$PWD"; then
+    if ! alacritty msg --socket="$socket" create-window --working-directory="$PWD" --command systemd-run --user --scope --send-sighup --quiet /usr/bin/fish; then
         if [[ "$target" == "toolbox" ]]; then
             exec t alacritty --socket="$socket"
         else
