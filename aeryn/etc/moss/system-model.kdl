@@ -108,6 +108,7 @@ packages {
     libxkbcommon-utils
     bear
     "binary(fuser)"
+    "binary(gnu-cp)" // uutils cp -f is broken
 
     // Compositors
     sway
