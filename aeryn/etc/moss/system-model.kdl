@@ -43,11 +43,13 @@ packages {
     exfatprogs
     dosfstools
     ntfsprogs
+    smartmontools
 
     // Essentials
     fish
     tmux
     git
+    jujutsu
     htop
     fzf
     gdb
@@ -150,7 +152,7 @@ packages {
     helix
     gtk-4-demos
     libadwaita-demos
-    dankmaterialshell
+    dux-shell
     kf6-kimageformats // .jxl support for DMS
     matugen
     qalculate
