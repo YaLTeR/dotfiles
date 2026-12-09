@@ -62,6 +62,14 @@ normal.family = "IosevkaY NFM Cn Md"
 # normal.family = "Maple Mono NF"
 # builtin_box_drawing = false
 
+[cursor.style]
+shape = "Beam"
+blinking = "On"
+
+[cursor.vi_mode_style]
+shape = "Block"
+blinking = "Off"
+
 [keyboard]
 bindings = [
   { key = "B",        mods = "Control|Shift", mode = "~Vi|~Search",  action = "ToggleViMode"       },
