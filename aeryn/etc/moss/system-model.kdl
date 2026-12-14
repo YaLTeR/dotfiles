@@ -75,7 +75,6 @@ packages {
     gettext
     man-pages
     gstreamer-plugins-base-tools
-    ntfs-3g
     fcitx5
 
     // Waiting for espeak-ng package
@@ -109,6 +108,7 @@ packages {
     f3
     libxkbcommon-utils
     bear
+    netcat
     "binary(fuser)"
     "binary(gnu-cp)" // uutils cp -f is broken
 
@@ -187,6 +187,8 @@ packages {
     "pkgconfig(libudev)"
     "pkgconfig(pango)"
     "pkgconfig(xkbcommon)"
+
+    "pkgconfig(libavformat)"
 
     glibc-dbginfo
     glib2-dbginfo

@@ -215,6 +215,7 @@ window-rule {
     match app-id="^steam_app_524220$" // NieR:Automata
     match app-id="^steam_app_1299460$" // Wanderstop
     match app-id="^steam_app_1478500$" // Big Walk
+    match app-id="^steam_app_835960$" // The Talos Principle 2
     match app-id=r#"^org\.gnome\.Showtime$"#
     match app-id=r#"^rs\.bxt\.TasLogReader"#
     // match app-id="^Minecraft"
