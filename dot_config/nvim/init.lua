@@ -378,7 +378,7 @@ vim.diagnostic.config {
 -- Briefly highlight yanked text
 vim.api.nvim_create_autocmd('TextYankPost', {
   callback = function()
-    vim.hl.on_yank {}
+    vim.hl.hl_op {}
   end,
 })
 
@@ -392,6 +392,12 @@ for i = 1, 9 do
   end)
 end
 
+local ctrl_l_default = '<Cmd>nohlsearch<Bar>diffupdate'
+  .. '<Bar>call nvim_buf_clear_namespace(0, nvim_create_namespace("nvim.multicursor"), 0, -1)'
+  .. '<Bar>normal! <C-L><CR>'
+vim.keymap.set('n', '<A-l>', ctrl_l_default)
+vim.keymap.set('n', '<A-д>', ctrl_l_default)
+
 vim.keymap.set('i', '<C-ц>', '<C-w>')
 vim.keymap.set('n', '<C-s>', vim.cmd.update)
 vim.keymap.set('n', '<C-ы>', vim.cmd.update)
@@ -400,11 +406,8 @@ vim.keymap.set('n', '<F5>', function()
 end)
 vim.keymap.set('n', 'U', vim.cmd.redo)
 vim.keymap.set('n', 'Г', vim.cmd.redo)
-vim.keymap.set('n', '<A-l>', ':nohlsearch<CR>:diffupdate<CR>:syntax sync fromstart<CR><C-L>')
-vim.keymap.set('n', '<A-д>', ':nohlsearch<CR>:diffupdate<CR>:syntax sync fromstart<CR><C-L>')
 vim.keymap.set('n', '<A-z>', ':set invwrap<CR>')
 vim.keymap.set('n', '<A-я>', ':set invwrap<CR>')
-vim.keymap.set('n', 'Q', '@@')
 vim.keymap.set({ 'n', 'x', 'o' }, 'gl', '$')
 vim.keymap.set({ 'n', 'x', 'o' }, 'пд', '$')
 vim.keymap.set({ 'n', 'x', 'o' }, 'gh', '0')
@@ -415,6 +418,9 @@ vim.keymap.set('v', '>', '>gv')
 vim.keymap.set('v', '<', '<gv')
 vim.keymap.set('n', '[d', vim.diagnostic.goto_prev)
 vim.keymap.set('n', ']d', vim.diagnostic.goto_next)
+
+vim.keymap.set('n', ')', ']C')
+vim.keymap.set('n', '(', '[C')
 
 vim.keymap.set('n', '<space>g', ':tab Git<CR>')
 vim.keymap.set('n', '<space>t', ':tab terminal /usr/bin/fish<CR>')
@@ -496,7 +502,7 @@ vim.keymap.set('n', 'cZ', '<Plug>(nvim-surround-change-line)')
 vim.api.nvim_create_autocmd('FileType', {
   pattern = 'rust',
   callback = function()
-    vim.opt_local.colorcolumn = { 100 }
+    vim.opt_local.colorcolumn = '100'
   end,
 })
 vim.api.nvim_create_autocmd('FileType', {
