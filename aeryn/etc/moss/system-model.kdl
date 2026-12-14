@@ -2,12 +2,12 @@ disable_warning #true
 repositories {
     // For very careful installation of new packages...
     /-volatile {
-        base-uri "https://cdn.aerynos.dev/"
+        base-uri "https://packages.aerynos.dev/"
         version "stream/volatile"
         priority 0
     }
     unstable {
-        base-uri "https://cdn.aerynos.dev/"
+        base-uri "https://packages.aerynos.dev/"
         version "stream/unstable"
         priority 10
     }
