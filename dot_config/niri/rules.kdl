@@ -384,6 +384,7 @@ window-rule {
     match app-id=r#"^org\.gnome\.Loupe"#
     match app-id=r#"^org\.gnome\.Nautilus"#
     match app-id=r#"^org\.gnome\.Papers"#
+    match app-id=r#"^papers$"#
     match app-id=r#"^org\.gnome\.Ptyxis"#
     match app-id=r#"^org\.gnome\.Calculator"#
     match app-id=r#"^org\.gnome\.TextEditor"#
