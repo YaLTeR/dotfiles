@@ -109,6 +109,7 @@ packages {
     libxkbcommon-utils
     bear
     netcat
+    "binary(dig)"
     "binary(fuser)"
     "binary(gnu-cp)" // uutils cp -f is broken
 
