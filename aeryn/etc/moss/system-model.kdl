@@ -76,10 +76,7 @@ packages {
     man-pages
     gstreamer-plugins-base-tools
     fcitx5
-
-    // Waiting for espeak-ng package
-    // speech-dispatcher
-    // speech-dispatcher-utils
+    orca
 
     // Packaging
     build-essential
