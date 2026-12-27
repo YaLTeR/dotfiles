@@ -391,6 +391,7 @@ window-rule {
     match app-id=r#"^org\.gnome\.TextEditor"#
     match app-id=r#"^org\.gnome\.Settings"#
     match app-id=r#"^org\.gnome\.Decibels"#
+    match app-id=r#"^xdg-desktop-portal-gnome$"#
     match app-id=r#"^org\.gnome\.gitlab\.YaLTeR\.VideoTrimmer"#
     match app-id=r#"^video-trimmer"#
     match app-id=r#"^org\.gnome\.gitlab\.YaLTeR\.Identity"#
