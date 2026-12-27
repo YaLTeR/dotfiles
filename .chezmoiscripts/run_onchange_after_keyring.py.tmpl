@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+# {{ include ".chezmoiscripts/.keyring.age" | sha256sum }}
+
+import json
+import os
+import subprocess
+from pathlib import Path
+
+path = Path(os.environ["CHEZMOI_SOURCE_DIR"]) / ".chezmoiscripts/.keyring.age"
+entries = json.loads(subprocess.check_output(["chezmoi", "decrypt", path]))
+
+for entry in entries:
+    args = ["secret-tool", "store", "--label", entry["label"]]
+    for key, value in entry["attributes"].items():
+        args.extend([key, value])
+
+    subprocess.run(args, input=entry["secret"].encode(), check=True)
