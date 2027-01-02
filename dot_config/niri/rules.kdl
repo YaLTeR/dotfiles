@@ -514,8 +514,9 @@ window-rule {
     }
 }
 
-/-window-rule {
+window-rule {
     match app-id=r#"^sh\.ppy\.osu$"#
+    match app-id=r#"^steam_app_1809540$"# // Nine Sols
     max-width 2844
     // max-width 1920
     // variable-refresh-rate true
